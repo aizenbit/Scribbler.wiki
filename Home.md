@@ -4,5 +4,5 @@ Scribbler
 
 ----
 
-####[Скачать последнюю версию](https://github.com/aizenbit/Scribbler/releases)
+####[Download Lastest Version](https://github.com/aizenbit/Scribbler/releases)
 
