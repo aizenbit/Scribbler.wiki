@@ -2,7 +2,7 @@ Scribbler Home [**en**|[ru](https://github.com/aizenbit/Scribbler/wiki/Дома�
 ====
 
 ## For Users:
-#### User Manual [[en](https://github.com/aizenbit/Scribbler/wiki/User-manual)|[ru](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя)]
+#### [User Manual](https://github.com/aizenbit/Scribbler/wiki/User-manual) [[en](https://github.com/aizenbit/Scribbler/wiki/User-manual)|[ru](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя)]
 #### [Download Lastest Version](https://github.com/aizenbit/Scribbler/releases)
 
 ## Contributing:
