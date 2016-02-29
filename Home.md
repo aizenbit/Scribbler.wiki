@@ -9,7 +9,7 @@ Scribbler Home [**en**|[ru](https://github.com/aizenbit/Scribbler/wiki/Дома�
 
 There are plenty ways of contributing to Scribbler. Some of them are:
 
-* Have a question or suggestion? Make an issue and say what you want. :)
+* Have a question or suggestion? Make an [issue](https://github.com/aizenbit/Scribbler/issues) and say what you want. :)
 * Testing and reporting bugs
 * Translating
 * Coding
