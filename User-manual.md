@@ -8,7 +8,7 @@ which you can then save and print. If you’re too lazy to create own font, you 
 
 **How to**:
 
-1. Draw the characters in any vector editor using the color #000000 with the freehand tool and save them in SVG format.
+1. Draw the characters in any vector editor with the freehand tool and save them in SVG format.
 2. Use the font editor to create a new font file in the same folder, where the SVG-files locates.
 3. Upload files via font editor, set the points of connection with nearby letters, line height and symbol width
 4. Convert text to handwritten using your font.
