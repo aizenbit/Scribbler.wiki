@@ -1,8 +1,15 @@
-Scribbler
-======
-#User Manual [[en](https://github.com/aizenbit/Scribbler/wiki/User-manual)|[ru](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя)]
+Scribbler Home [**en**|[ru](https://github.com/aizenbit/Scribbler/wiki/Домашняя-страница)]
+====
 
-----
+## For Users:
+#### User Manual [[en](https://github.com/aizenbit/Scribbler/wiki/User-manual)|[ru](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя)]
+#### [Download Lastest Version](https://github.com/aizenbit/Scribbler/releases)
 
-####[Download Lastest Version](https://github.com/aizenbit/Scribbler/releases)
+## Contributing:
 
+There are plenty ways of contributing to Scribbler. Some of them are:
+
+* Have a question or suggestion? Make an issue and say what you want. :)
+* Testing and reporting bugs
+* Translating
+* Coding
