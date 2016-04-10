@@ -11,5 +11,5 @@ There are plenty ways of contributing to Scribbler. Some of them are:
 
 * Make an [issue](https://github.com/aizenbit/Scribbler/issues) if you have a question or suggestion
 * Testing and reporting bugs
-* Translating
+* Translating, correction of grammatical and other errors
 * Coding
