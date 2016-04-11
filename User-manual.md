@@ -15,6 +15,14 @@ Scribbler allows you to make handwritten text from a typed in text by simulating
 6. Go to preferences and set the Scribbler's output up as you want.
 7. Convert text to handwritten using your font. You can now save or print the result.
 
+To make it clearer, here is the font editor:
+
+![Font Editor](https://cloud.githubusercontent.com/assets/5664923/14422678/b25fea40-ffe0-11e5-9d77-ee01e388094c.PNG)
+
+And there are different output settings:
+
+![Preferences](https://cloud.githubusercontent.com/assets/5664923/14422683/b584f58a-ffe0-11e5-8c2f-5c393a7b0489.PNG)
+
 ###Shortcuts:
 ####In the main window:
 * **Ctrl + R** - Convert to handwritten
