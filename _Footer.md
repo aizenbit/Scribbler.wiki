@@ -1,1 +1,5 @@
-This is test footer.
+Scribbler Wiki
+-
+[Home](https://github.com/aizenbit/Scribbler/wiki) • [Download](https://github.com/aizenbit/Scribbler/wiki#download-lastest-version) • [Contributing](https://github.com/aizenbit/Scribbler/wiki#contributing) | [User Manual](https://github.com/aizenbit/Scribbler/wiki/User-manual) • [How to](https://github.com/aizenbit/Scribbler/wiki/User-manual#how-to) • [Shortcuts](https://github.com/aizenbit/Scribbler/wiki/User-manual#shortcuts)
+
+[Домашняя страница](https://github.com/aizenbit/Scribbler/wiki/Домашняя-страница) • [Скачать](https://github.com/aizenbit/Scribbler/wiki/Домашняя-страница#Скачать-последнюю-версию) • [Помочь](https://github.com/aizenbit/Scribbler/wiki/Домашняя-страница#Скачать-последнюю-версию) | [Руководство пользователя](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя) • [Как сделать свой почерк](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя#Как-сделать-свой-почерк) • [Список горячих клавиш](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя#Список-горячих-клавиш)
