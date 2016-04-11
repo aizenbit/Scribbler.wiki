@@ -12,7 +12,7 @@ Scribbler allows you to make handwritten text from a typed in text by simulating
 3. Use the font editor to create a new font file in the same folder, where the SVG-files locates.
 4. Try to upload images automatically via font editor, or upload them, manually specifying which image belongs to which character.
 5. Set the points of connection with nearby letters, line height and character width.
-6. Go to preferences and set the Scribbler's output up as you want.
+6. Go to preferences and set up the Scribbler's output as you want.
 7. Convert text to handwritten using your font. You can now save or print the result.
 
 To make it clearer, here is the font editor:
