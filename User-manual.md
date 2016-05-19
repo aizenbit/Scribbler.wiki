@@ -12,11 +12,11 @@
 
 To make it clearer, here is the font editor:
 
-![Font Editor](https://cloud.githubusercontent.com/assets/5664923/14422678/b25fea40-ffe0-11e5-9d77-ee01e388094c.PNG)
+![e2](https://cloud.githubusercontent.com/assets/5664923/15408604/bc1533b8-1e19-11e6-8502-19bcb3c3df94.png)
 
 And there are different output settings:
 
-![Preferences](https://cloud.githubusercontent.com/assets/5664923/14422683/b584f58a-ffe0-11e5-8c2f-5c393a7b0489.PNG)
+![e3](https://cloud.githubusercontent.com/assets/5664923/15408603/bc114b5e-1e19-11e6-8e20-1de302c7e713.png)
 
 ###Shortcuts:
 ####In the main window:
