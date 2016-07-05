@@ -4,6 +4,14 @@ Scribbler allows you to make handwritten text from a typed in text by simulating
 
 ![1](https://cloud.githubusercontent.com/assets/5664923/15408497/31948478-1e19-11e6-97a6-49a789e3e0e6.png)
 
+###Features: 
+* A plausible imitation of the technical pen
+* Unlimited number of signs of the same character
+* Support sheets of any size with any margins
+* Changing the thickness, color and character size - without loss of quality when printing
+* Hyphenation and wrapping of words
+* Support Windows and Linux
+
 ## For Users:
 #### [User Manual](https://github.com/aizenbit/Scribbler/wiki/User-manual) [[en](https://github.com/aizenbit/Scribbler/wiki/User-manual)|[ru](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя)]
 #### [Download Lastest Version](https://github.com/aizenbit/Scribbler/releases)
