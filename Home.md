@@ -1,6 +1,6 @@
 Scribbler Home [**en**|[ru](https://github.com/aizenbit/Scribbler/wiki/Домашняя-страница)]
 ====
-Scribbler allows you to make handwritten text from a typed in text by simulating your own handwriting. It can be used to design invitations, greetings and inscriptions of celebrations. However, Scribbler is designed to generate large amounts of text, not only short inscriptions, so it can also be used for writing handwritten letters. It takes the characters that you have prepared beforehand in a graphical editor, and places them on a sheet, which you can then save and print. If you can not or do not want create your own font, you can use the default one.
+Scribbler allows you to create handwritten text from a typed text by simulating your own handwriting. It can be used to design invitations, greetings and inscriptions of celebrations. However, Scribbler is designed to generate large amounts of text, not only short inscriptions, so it can also be used for writing handwritten letters. It takes the characters that you have prepared beforehand in a graphical editor, and places them on a sheet, which you can then save and print. If you can not or do not want create your own font, you can use the default one.
 
 ![1](https://cloud.githubusercontent.com/assets/5664923/15408497/31948478-1e19-11e6-97a6-49a789e3e0e6.png)
 
