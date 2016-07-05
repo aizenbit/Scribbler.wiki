@@ -16,3 +16,5 @@ There are plenty ways of contributing to Scribbler. Some of them are:
 * Testing and reporting bugs
 * Translating, correction of grammatical and other errors
 * Coding
+
+##### [TODO list](https://github.com/aizenbit/Scribbler/issues/2) [Russian only]
