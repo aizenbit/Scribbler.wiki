@@ -14,7 +14,7 @@ Scribbler allows you to create handwritten text from a typed text by simulating 
 
 ## For Users:
 #### [User Manual](https://github.com/aizenbit/Scribbler/wiki/User-manual) [[en](https://github.com/aizenbit/Scribbler/wiki/User-manual)|[ru](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя)]
-#### [Download Latest Version](https://github.com/aizenbit/Scribbler/releases)
+#### [Download Latest Version](https://github.com/aizenbit/Scribbler/releases/latest)
 
 ## Contributing:
 
