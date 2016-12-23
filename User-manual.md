@@ -16,8 +16,8 @@ To make it clearer, here is the font editor:
 
 And there are different output settings:
 
-![Settings](https://cloud.githubusercontent.com/assets/5664923/16809824/646da0aa-492a-11e6-962f-3ac88200dd7b.png)
-
+![Settings 1](https://cloud.githubusercontent.com/assets/5664923/21459206/4a12f1d0-c94d-11e6-87b6-2318cdafd264.png)
+![Settings 2](https://cloud.githubusercontent.com/assets/5664923/21459202/406c7a48-c94d-11e6-89e4-5378675cb5d2.png)
 ###Shortcuts:
 ####In the main window:
 * **Ctrl + R** - Convert to handwritten
