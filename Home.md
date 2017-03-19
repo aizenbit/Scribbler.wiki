@@ -4,7 +4,7 @@ Scribbler allows you to create handwritten text from a typed text by simulating 
 
 ![Scribbler](https://cloud.githubusercontent.com/assets/5664923/21458901/563f01f8-c94b-11e6-9ec6-a50d88b31d28.png)
 
-###Features: 
+### Features: 
 * A plausible imitation of the technical pen
 * Unlimited number of signs of the same character
 * Support sheets of any size with any margins
