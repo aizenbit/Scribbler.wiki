@@ -11,10 +11,12 @@ Scribbler allows you to create handwritten text from a typed text by simulating 
 * Changing the thickness, color and character size - without loss of quality when printing
 * Hyphenation and wrapping of words
 * Support Windows and Linux
+* There is also a [fork for OS X](https://github.com/deseven/Scribbler)
 
 ## For Users:
 #### [User Manual](https://github.com/aizenbit/Scribbler/wiki/User-manual) [[en](https://github.com/aizenbit/Scribbler/wiki/User-manual)|[ru](https://github.com/aizenbit/Scribbler/wiki/Руководство-пользователя)]
 #### [Download Latest Version](https://github.com/aizenbit/Scribbler/releases/latest)
+#### [Download the OS X Version](https://github.com/deseven/Scribbler/releases) (разрабатывается [deseven](https://github.com/deseven/Scribbler))
 
 ## Contributing:
 
